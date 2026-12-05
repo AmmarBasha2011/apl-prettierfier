@@ -1,0 +1,20 @@
+{
+  "name": "prettierfier",
+  "package": "prettierfier",
+  "version": "1.0.0",
+  "title": "مكتبة prettierfier — مكتبة prettierfier للغة APL للغة APL",
+  "description": "مكتبة prettierfier للغة APL. كلمات عربية للغة APL تلف حزمة prettierfier.",
+  "entry": "prettierfier_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prettierfier"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prettierfier"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prettierfier"
+}
